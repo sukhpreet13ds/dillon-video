@@ -75,11 +75,11 @@ const Footer = () => {
           <div className="footer-col-links animate-on-scroll" data-animation="animate__fadeInUp">
             <h4 className="footer-col-title">Learn</h4>
             <ul className="footer-link-list">
-              <li><a href="#blog">Blog</a></li>
-              <li><a href="#events">Events & Summits</a></li>
-              <li><a href="#stories">Customer Stories</a></li>
-              <li><a href="#whats-new">What's new</a></li>
-              <li><a href="#help">Help Center</a></li>
+              <li><Link to="/blogs">Blog</Link></li>
+              <li><Link to="/events-summits">Events & Summits</Link></li>
+              <li><Link to="/customer-stories">Customer Stories</Link></li>
+              <li><Link to="/whats-new">What's new</Link></li>
+              <li><Link to="/help-center">Help Center</Link></li>
             </ul>
           </div>
         </div>

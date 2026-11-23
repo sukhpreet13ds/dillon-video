@@ -18,6 +18,14 @@ import About from './pages/About'
 import Inquiry from './pages/Inquiry'
 import Careers from './pages/Careers'
 import Contact from './pages/Contact'
+import Blogs from './pages/Blogs'
+import Blogview from './pages/Blogview'
+import Clinton from './authors/Clinton'
+import Faith from './authors/Faith'
+import CustomerStories from './pages/CustomerStories'
+import EventSummit from './pages/EventSummit'
+import WhatsNew from './pages/WhatsNew'
+import HelpCenter from './pages/HelpCenter'
 import ThankYou from './pages/ThankYou'
 import Navbar from './components/Navbar'
 import ScrollToTop from './components/ScrollToTop'
@@ -42,6 +50,25 @@ function App() {
           <Route path="/project-inquiry" element={<Inquiry />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/contact-us" element={<Contact />} />
+          <Route path="/blogs" element={<Blogs />} />
+          <Route path="/blog" element={<Blogs />} />
+          <Route path="/blog-view" element={<Blogview />} />
+          <Route path="/blogview" element={<Blogview />} />
+          <Route path="/blog/:id" element={<Blogview />} />
+          <Route path="/blogs/:id" element={<Blogview />} />
+          <Route path="/author/clinton" element={<Clinton />} />
+          <Route path="/authors/clinton" element={<Clinton />} />
+          <Route path="/author/faith" element={<Faith />} />
+          <Route path="/authors/faith" element={<Faith />} />
+          <Route path="/customer-stories" element={<CustomerStories />} />
+          <Route path="/stories" element={<CustomerStories />} />
+          <Route path="/events-summits" element={<EventSummit />} />
+          <Route path="/event-summit" element={<EventSummit />} />
+          <Route path="/events" element={<EventSummit />} />
+          <Route path="/whats-new" element={<WhatsNew />} />
+          <Route path="/what-is-new" element={<WhatsNew />} />
+          <Route path="/help-center" element={<HelpCenter />} />
+          <Route path="/help" element={<HelpCenter />} />
           <Route path="/branding" element={<Branding />} />
           <Route path="/branding-videos" element={<Branding />} />
           <Route path="/drone" element={<Drone />} />

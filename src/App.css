@@ -13,18 +13,22 @@
   padding: 0;
   box-sizing: border-box;
 }
+
 ::-webkit-scrollbar {
-    width: 3.5px;
-}         
+  width: 3.5px;
+}
+
 ::-webkit-scrollbar-track {
-    background: #ffffff;
+  background: #ffffff;
 }
+
 ::-webkit-scrollbar-thumb {
-    background: #A30604;
-    border-radius: 10px;
+  background: #A30604;
+  border-radius: 10px;
 }
+
 ::-webkit-scrollbar-thumb:hover {
-    background: #c90300;
+  background: #c90300;
 }
 
 @media (max-width: 1800px) {
@@ -63,6 +67,16 @@
   .services-showcase-container {
     max-width: 100%;
     width: 100%;
+  }
+
+  .blogs-container,
+  .blogview-container,
+  .author-container,
+  .stories-container,
+  .events-container,
+  .whatsnew-container,
+  .help-container {
+    max-width: 1740px;
   }
 }
 
@@ -121,8 +135,22 @@
     padding: 0.75rem 2rem;
   }
 
+  .navbar-logo-img {
+    height: 82px;
+  }
+
   .navbar-menu {
     gap: 20px;
+  }
+
+  .nav-phone-btn {
+    padding: 0.55rem 1.15rem;
+    font-size: 16px;
+  }
+
+  .nav-cta-btn {
+    padding: 0.6rem 1.25rem;
+    font-size: 16px;
   }
 
   .hero-container {
@@ -234,6 +262,48 @@
   .marquee-text {
     font-size: 26px;
   }
+
+  /* Blogs & Authors - Large Desktops */
+  .blogs-container,
+  .blogview-container,
+  .author-container {
+    padding: 0 2.5rem;
+  }
+
+  .author-display-name {
+    font-size: 3.4rem;
+  }
+
+  .blogs-hero-title {
+    font-size: 4.2rem;
+  }
+
+  .blogview-title {
+    font-size: 3.1rem;
+  }
+
+  .blogview-grid-layout {
+    grid-template-columns: 1fr 360px;
+    gap: 3rem;
+  }
+
+  .blogview-sidebar-col {
+    width: 360px;
+  }
+
+  .stories-container,
+  .events-container,
+  .whatsnew-container,
+  .help-container {
+    padding: 0 2.5rem;
+  }
+
+  .stories-hero-title,
+  .events-hero-title,
+  .whatsnew-hero-title,
+  .help-hero-title {
+    font-size: 4.2rem;
+  }
 }
 
 /* 2. MINI DESKTOPS & LANDSCAPE TABLETS (Together) */
@@ -243,22 +313,26 @@
     gap: 1rem;
   }
 
+  .navbar-logo-img {
+    height: 75px;
+  }
+
   .navbar-menu {
-    gap: 1.25rem;
+    gap: 1.15rem;
   }
 
   .navbar-link {
-    font-size: 17px;
+    font-size: 15px;
   }
 
   .nav-phone-btn {
-    padding: 0.55rem 1rem;
-    font-size: 0.82rem;
+    padding: 0.5rem 0.95rem;
+    font-size: 0.8rem;
   }
 
   .nav-cta-btn {
-    padding: 0.6rem 1.2rem;
-    font-size: 0.82rem;
+    padding: 0.55rem 1.1rem;
+    font-size: 0.8rem;
   }
 
   .hero-container {
@@ -613,20 +687,121 @@
   .contact-next-heading {
     font-size: 2.85rem;
   }
+
+  /* Blogs & Authors - Mini Desktops & Landscape Tablets */
+  .blogs-container,
+  .blogview-container,
+  .author-container {
+    padding: 0 2rem;
+  }
+
+  .author-profile-grid {
+    grid-template-columns: 280px 1fr;
+    gap: 3rem;
+  }
+
+  .author-display-name {
+    font-size: 3rem;
+  }
+
+  .blogs-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  .blogs-hero-title {
+    font-size: 3.6rem;
+  }
+
+  .blogview-title {
+    font-size: 2.6rem;
+  }
+
+  .blogview-grid-layout {
+    grid-template-columns: 1fr 340px;
+    gap: 2.25rem;
+  }
+
+  .blogview-sidebar-col {
+    width: 340px;
+  }
+
+  .stories-container,
+  .events-container,
+  .whatsnew-container,
+  .help-container {
+    padding: 0 2rem;
+  }
+
+  .stories-hero-title,
+  .events-hero-title,
+  .whatsnew-hero-title,
+  .help-hero-title {
+    font-size: 3.6rem;
+  }
+
+  .events-capabilities-grid,
+  .whatsnew-tech-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .events-hero-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+  }
+
+  .stories-cards-grid,
+  .whatsnew-timeline-grid {
+    gap: 2.25rem;
+  }
 }
 
 /* 3. PORTRAIT TABLETS (Separate) */
 @media (min-width: 577px) and (max-width: 991px) {
   .navbar-container {
-    padding: 0.75rem 1.5rem;
+    padding: 0.65rem 1.5rem;
+    gap: 0.75rem;
+  }
+
+  .navbar-logo-img {
+    height: 68px;
   }
 
   .navbar-menu {
     display: none;
   }
 
+  .navbar-actions {
+    margin-left: auto;
+    gap: 0.55rem;
+  }
+
+  .nav-phone-btn {
+    padding: 0.45rem 0.85rem;
+    font-size: 13.5px;
+    gap: 0.4rem;
+  }
+
+  .nav-phone-btn svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  .nav-cta-btn {
+    padding: 0.48rem 1rem;
+    font-size: 13.5px;
+    gap: 0.4rem;
+  }
+
+  .nav-cta-btn .cta-arrow {
+    font-size: 0.85rem;
+  }
+
   .mobile-toggle {
     display: flex;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
   }
 
   .mobile-nav-item {
@@ -648,17 +823,17 @@
   }
 
   .hero-heading .line-powerful {
-    font-size: 145px;
+    font-size: 115px;
   }
 
   .hero-heading .line-visuals {
-    font-size: 125px;
-    /* margin-left: 0.8rem; */
+    font-size: 100px;
+    margin-left: 2.5rem;
   }
 
   .hero-heading .line-production {
-    font-size: 72px;
-    margin-left: 7rem;
+    font-size: 58px;
+    margin-left: 3rem;
   }
 
   .hero-bottom-bar {
@@ -1306,6 +1481,102 @@
   }
 
   .contact-logos-row {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+
+  /* Blogs & Authors - Portrait Tablets */
+  .blogs-container,
+  .blogview-container,
+  .author-container {
+    padding: 0 1.5rem;
+  }
+
+  .author-profile-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .author-left-col {
+    position: static;
+    max-width: 320px;
+  }
+
+  .author-display-name {
+    font-size: 2.8rem;
+  }
+
+  .blogs-hero-section {
+    padding: 3.5rem 0 2.5rem;
+  }
+
+  .blogs-hero-title {
+    font-size: 3.2rem;
+  }
+
+  .blogs-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .blogview-title {
+    font-size: 2.4rem;
+  }
+
+  .blogview-grid-layout {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+  }
+
+  .blogview-sidebar-col {
+    width: 100%;
+  }
+
+  .blogview-sidebar-sticky {
+    position: static;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .stories-container,
+  .events-container,
+  .whatsnew-container,
+  .help-container {
+    padding: 0 1.5rem;
+  }
+
+  .stories-hero-title,
+  .events-hero-title,
+  .whatsnew-hero-title,
+  .help-hero-title {
+    font-size: 3.2rem;
+  }
+
+  .stories-cards-grid,
+  .whatsnew-timeline-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .events-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .events-capabilities-grid,
+  .events-workflow-grid,
+  .events-packages-grid,
+  .whatsnew-tech-grid,
+  .help-cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .events-faq-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .stories-logos-grid {
     grid-template-columns: repeat(3, 1fr);
     gap: 2rem;
   }
@@ -2101,8 +2372,9 @@
   .booking-success-desc {
     font-size: 14px;
   }
+
   .service-explore-right-col {
-  font-size: 1rem;
+    font-size: 1rem;
   }
 
   /* Our Work - Mobile */
@@ -2151,7 +2423,7 @@
     padding-bottom: 0.35rem;
     flex-wrap: nowrap;
     -webkit-overflow-scrolling: touch;
-     scrollbar-width: thin; 
+    scrollbar-width: thin;
   }
 
   .ourwork-filter-pill {
@@ -2275,9 +2547,11 @@
     grid-template-columns: 1fr;
     gap: 2.5rem;
   }
-.about-container-page {
-padding: 0 1rem;
-}
+
+  .about-container-page {
+    padding: 0 1rem;
+  }
+
   .about-hero-title {
     font-size: 2.85rem;
     margin-bottom: 1.25rem;
@@ -2570,9 +2844,11 @@ padding: 0 1rem;
   .careers-hero-meta-row {
     padding-top: 2.5rem;
   }
-.ourwork-filter-pill.active{
-  box-shadow: none;
-}
+
+  .ourwork-filter-pill.active {
+    box-shadow: none;
+  }
+
   .careers-hero-meta-tag {
     font-size: 11px;
   }
@@ -2800,9 +3076,10 @@ padding: 0 1rem;
   }
 
 
-.contact-service-pill {
-font-size: 9px;
-}
+  .contact-service-pill {
+    font-size: 9px;
+  }
+
   .contact-submit-row {
     flex-direction: column;
     align-items: flex-start;
@@ -2846,5 +3123,211 @@ font-size: 9px;
 
   .contact-logo-img {
     max-height: 42px;
+  }
+
+  /* Blogs & Authors - Mobile */
+  .blogs-container,
+  .blogview-container,
+  .author-container {
+    padding: 0 1.25rem;
+  }
+
+  .author-profile-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .author-left-col {
+    position: static;
+    max-width: 100%;
+  }
+
+  .author-display-name {
+    font-size: 2.2rem;
+  }
+
+  .author-display-role {
+    font-size: 12px;
+  }
+
+  .author-articles-title {
+    font-size: 2rem;
+  }
+
+  .blogs-hero-section {
+    padding: 2.5rem 0 2rem;
+  }
+
+  .blogs-hero-title {
+    font-size: 2.35rem;
+  }
+
+  .blogs-hero-intro {
+    font-size: 15px;
+  }
+
+  .blogs-cards-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+  }
+
+  .blog-card-title {
+    font-size: 1rem;
+  }
+
+  .blogview-title {
+    font-size: 1.95rem;
+  }
+
+  .blogview-paragraph {
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  .blogview-quote-text {
+    font-size: 1.3rem;
+  }
+
+  .blogview-grid-layout {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .blogview-sidebar-col {
+    width: 100%;
+  }
+
+  .blogview-sidebar-sticky {
+    position: static;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .sidebar-card {
+    padding: 1.25rem;
+  }
+
+  .blog-card-body {
+    padding: 1.75rem 0.65rem 0.85rem;
+  }
+
+  .blog-card-excerpt,
+  .blog-card-author-name {
+    font-size: 11px;
+  }
+
+  .blog-card-author-avatar-wrap {
+    width: 32px;
+    height: 32px;
+  }
+
+  .blog-read-more-btn {
+    font-size: 12px;
+  }
+
+  .blog-card {
+    font-size: 8px;
+  }
+
+  .blogs-filter-pill {
+    padding: 0.35rem 1.25rem;
+    font-size: 11.5px;
+  }
+
+  .blog-card-author-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .blog-card-meta {
+    font-size: 7.5px;
+  }
+
+  .blog-meta-icon {
+    font-size: 9px
+  }
+
+  .blogview-featured-media {
+    border-radius: 10px;
+  }
+
+  .blogview-h2 {
+    font-size: 2rem;
+  }
+
+  .blogview-quote-box {
+    padding: 1rem 1rem;
+  }
+
+  .blogview-list-box {
+    padding: 1.75rem 1rem;
+  }
+
+  .stories-container,
+  .events-container,
+  .whatsnew-container,
+  .help-container {
+    padding: 0 1.25rem;
+  }
+
+  .stories-hero-title,
+  .events-hero-title,
+  .whatsnew-hero-title,
+  .help-hero-title {
+    font-size: 2.35rem;
+  }
+
+  .stories-hero-intro,
+  .events-hero-intro,
+  .whatsnew-hero-intro,
+  .help-hero-intro {
+    font-size: 15px;
+  }
+
+  .stories-cards-grid,
+  .whatsnew-timeline-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .stories-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stories-card-body,
+  .whatsnew-card-body,
+  .events-capability-card,
+  .events-package-card {
+    padding: 1.5rem;
+  }
+
+  .stories-logos-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.75rem;
+  }
+
+  .stories-cta-title,
+  .events-cta-heading,
+  .whatsnew-cta-title,
+  .help-cta-title {
+    font-size: 2.2rem;
+  }
+
+  .stories-cta-box,
+  .events-cta-inner,
+  .whatsnew-cta-inner,
+  .help-cta-inner {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .help-cards-grid, .whatsnew-tech-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .help-support-card {
+    padding: 1rem;
+  }
+  .story-card-body{
+        padding: 2.25rem 1.25rem 2.5rem;
   }
 }
