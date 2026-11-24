@@ -63,11 +63,11 @@ const Footer = () => {
             <h4 className="footer-col-title">Main</h4>
             <ul className="footer-link-list">
               <li><Link to="/our-work">Our work</Link></li>
-              <li><Link to="/about">Our people</Link></li>
+              <li><Link to="/our-people">Our people</Link></li>
               <li><Link to="/about">About us</Link></li>
-              <li><a href="#testimonials">Reviews</a></li>
               <li><Link to="/careers">Careers</Link></li>
-              <li><a href="#alternatives">Dillon Video vs. Alternatives</a></li>
+              <li><Link to="/privacy">Privacy policy</Link></li>
+              <li><Link to="/terms">Terms of use</Link></li>
             </ul>
           </div>
 
@@ -91,10 +91,8 @@ const Footer = () => {
           </p>
 
           <div className="footer-legal-links">
-            <a href="#privacy">Privacy policy</a>
-            <a href="#terms">Terms of use</a>
-            <a href="#status">Status page</a>
-            <a href="#dmca">DMCA</a>
+            <Link to="/privacy">Privacy policy</Link>
+            <Link to="/terms">Terms of use</Link>
           </div>
 
           <div className="footer-social-links">

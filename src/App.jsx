@@ -27,6 +27,9 @@ import EventSummit from './pages/EventSummit'
 import WhatsNew from './pages/WhatsNew'
 import HelpCenter from './pages/HelpCenter'
 import ThankYou from './pages/ThankYou'
+import Privacy from './pages/Privacy'
+import Terms from './pages/Terms'
+import OurPeople from './pages/OurPeople'
 import Navbar from './components/Navbar'
 import ScrollToTop from './components/ScrollToTop'
 import { BookingModalProvider } from './context/BookingModalContext'
@@ -85,6 +88,13 @@ function App() {
           <Route path="/real-estate" element={<RealEstate />} />
           <Route path="/real-estate-photography" element={<RealEstate />} />
           <Route path="/thank-you" element={<ThankYou />} />
+          <Route path="/privacy" element={<Privacy />} />
+          <Route path="/privacy-policy" element={<Privacy />} />
+          <Route path="/terms" element={<Terms />} />
+          <Route path="/terms-of-use" element={<Terms />} />
+          <Route path="/terms-and-conditions" element={<Terms />} />
+          <Route path="/our-people" element={<OurPeople />} />
+          <Route path="/people" element={<OurPeople />} />
         </Routes>
       </Router>
     </BookingModalProvider>

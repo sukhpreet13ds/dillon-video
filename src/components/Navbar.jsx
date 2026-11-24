@@ -126,14 +126,11 @@ const MegaMenuDropdown = ({
       {/* Column 1: Services List (Left) */}
       <div className="mega-col-left">
         <span className="mega-section-label">SERVICES</span>
-        <ul
-          className="mega-services-list"
-          onMouseLeave={() => setActiveServiceIndex(null)}
-        >
+        <ul className="mega-services-list">
           {SERVICES_DATA.map((service, idx) => {
             const isHovered = idx === activeServiceIndex;
             const isCurrent = isServiceActive(service, currentPathname);
-            const isActive = isHovered || isCurrent;
+            const isActive = isHovered;
             return (
               <li key={service.id}>
                 <Link
@@ -264,6 +261,7 @@ const Navbar = () => {
 
   const closeMegaMenu = () => {
     setMegaMenuLocation(null);
+    setHoveredServiceIndex(null);
   };
 
   const handleServiceClick = () => {
