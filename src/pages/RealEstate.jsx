@@ -46,7 +46,7 @@ const RealEstate = () => {
 
             <div className="service-hero-intro-col">
               <p className="service-hero-intro-text">
-                Magazine-grade architectural interior photography, twilight captures, and immersive virtual walkthroughs that elevate residential and commercial listings.
+                Magazine-grade architectural interior photography and twilight captures that elevate residential and commercial listings.
               </p>
             </div>
           </div>

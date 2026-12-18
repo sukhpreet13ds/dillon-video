@@ -1,11 +1,11 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  FaShieldAlt, 
-  FaLock, 
-  FaPhoneAlt, 
-  FaArrowRight, 
-  FaCheckCircle 
+import {
+  FaShieldAlt,
+  FaLock,
+  FaPhoneAlt,
+  FaArrowRight,
+  FaCheckCircle
 } from 'react-icons/fa';
 import useScrollAnimation from '../hooks/useScrollAnimation';
 import Footer from '../components/Footer';
@@ -113,8 +113,8 @@ const Privacy = () => {
                 <p className="support-card-text">
                   Need a formal Non-Disclosure Agreement (NDA) or custom data handling rider for your upcoming shoot?
                 </p>
-                <a href="tel:3526200686" className="support-card-link">
-                  <FaPhoneAlt /> (352) 620-0686
+                <a href="tel:3522292711" className="support-card-link">
+                  <FaPhoneAlt /> (352) 229-2711
                 </a>
                 <Link to="/contact" className="support-card-cta">
                   <span>Send a message</span>
@@ -145,7 +145,7 @@ const Privacy = () => {
               <p>
                 We only collect information that is strictly necessary to evaluate project briefs, provide accurate production estimates, coordinate shoot logistics, and deliver broadcast-grade media assets.
               </p>
-              
+
               <h3 className="article-subheading">A. Information You Provide Voluntarily</h3>
               <ul className="legal-bullet-list">
                 <li>
@@ -353,7 +353,7 @@ const Privacy = () => {
                   <span>Corporate Office:</span> Ocala, Marion County, Florida, USA
                 </div>
                 <div className="contact-card-row">
-                  <span>Direct Phone:</span> <a href="tel:3526200686">(352) 620-0686</a>
+                  <span>Direct Phone:</span> <a href="tel:3522292711">(352) 229-2711</a>
                 </div>
                 <div className="contact-card-row">
                   <span>General Inquiries:</span> <Link to="/contact">Contact Page</Link>

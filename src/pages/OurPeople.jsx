@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  FaArrowRight, 
-  FaCheckCircle, 
-  FaAward, 
+import {
+  FaArrowRight,
+  FaCheckCircle,
+  FaAward,
   FaPhoneAlt,
   FaCalendarAlt
 } from 'react-icons/fa';
@@ -226,9 +226,9 @@ const OurPeople = () => {
                   <span>Work With {activeMember.name.split(' ')[0]} & Our Team</span>
                   <FaArrowRight />
                 </Link>
-                <a href="tel:3526200686" className="people-phone-link">
+                <a href="tel:3522292711" className="people-phone-link">
                   <FaPhoneAlt />
-                  <span>(352) 620-0686</span>
+                  <span>(352) 229-2711</span>
                 </a>
               </div>
             </div>

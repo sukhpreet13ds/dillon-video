@@ -160,8 +160,8 @@ const EventSummit = () => {
                   <span>Schedule a Production Consult</span>
                   <FaArrowRight className="btn-arrow" />
                 </Link>
-                <a href="tel:3526200686" className="events-secondary-btn">
-                  <span>Direct: (352) 620-0686</span>
+                <a href="tel:3522292711" className="events-secondary-btn">
+                  <span>Direct: (352) 229-2711</span>
                 </a>
               </div>
             </div>

@@ -77,8 +77,8 @@ const Footer = () => {
             <ul className="footer-link-list">
               <li><Link to="/blogs">Blog</Link></li>
               <li><Link to="/events-summits">Events & Summits</Link></li>
-              <li><Link to="/customer-stories">Customer Stories</Link></li>
-              <li><Link to="/whats-new">What's new</Link></li>
+              {/* <li><Link to="/customer-stories">Customer Stories</Link></li> */}
+              {/* <li><Link to="/whats-new">What's new</Link></li> */}
               <li><Link to="/help-center">Help Center</Link></li>
             </ul>
           </div>

@@ -1,11 +1,11 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  FaFileContract, 
-  FaPlane, 
-  FaCheckCircle, 
-  FaArrowRight, 
-  FaPhoneAlt 
+import {
+  FaFileContract,
+  FaPlane,
+  FaCheckCircle,
+  FaArrowRight,
+  FaPhoneAlt
 } from 'react-icons/fa';
 import useScrollAnimation from '../hooks/useScrollAnimation';
 import Footer from '../components/Footer';
@@ -116,8 +116,8 @@ const Terms = () => {
                 <p className="support-card-text">
                   Have questions regarding master service agreements, vendor onboarding, or custom licensing terms?
                 </p>
-                <a href="tel:3526200686" className="support-card-link">
-                  <FaPhoneAlt /> (352) 620-0686
+                <a href="tel:3522292711" className="support-card-link">
+                  <FaPhoneAlt /> (352) 229-2711
                 </a>
                 <Link to="/contact" className="support-card-cta">
                   <span>Contact Producer</span>
@@ -360,7 +360,7 @@ const Terms = () => {
                   <span>Executive Offices:</span> Ocala, Marion County, Florida, USA
                 </div>
                 <div className="contact-card-row">
-                  <span>Telephone:</span> <a href="tel:3526200686">(352) 620-0686</a>
+                  <span>Telephone:</span> <a href="tel:3522292711">(352) 229-2711</a>
                 </div>
                 <div className="contact-card-row">
                   <span>Contract Questions:</span> <Link to="/contact">Contact Page</Link>

@@ -1,21 +1,15 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
-import { FaPlay, FaArrowRight } from 'react-icons/fa';
+import { FaArrowRight } from 'react-icons/fa';
 import useScrollAnimation from '../hooks/useScrollAnimation';
-import useVideoThumbnail from '../hooks/useVideoThumbnail';
 import CTA from '../components/CTA';
 import Footer from '../components/Footer';
 import aboutRightImg from '../assets/about-right.png';
 import jeffImg from '../assets/jeff.png';
-import videoFallbackThumb from '../assets/vserv2.jpg';
-
-const ABOUT_VIMEO_URL = "https://player.vimeo.com/video/686751977?autoplay=1&title=0&byline=0&portrait=0";
+import aboutGreenImg from '../assets/aboutGreen.webp';
 
 const About = () => {
   useScrollAnimation();
-  const [isVideoPlaying, setIsVideoPlaying] = useState(false);
-
-  const videoThumb = useVideoThumbnail(ABOUT_VIMEO_URL, videoFallbackThumb);
 
   return (
     <main className="about-page-main">
@@ -164,52 +158,16 @@ const About = () => {
           </span>
 
           <div className="about-horizon-grid">
-            {/* Left: Video Player Box */}
+            {/* Left: Image Box */}
             <div className="about-horizon-left animate-on-scroll" data-animation="animate__fadeInUp">
               <div className="about-video-media-box">
-                {!isVideoPlaying ? (
-                  <div
-                    className="about-video-poster"
-                    onClick={() => setIsVideoPlaying(true)}
-                    role="button"
-                    tabIndex={0}
-                    aria-label="Play Ocala and worldwide production video"
-                    onKeyDown={(e) => {
-                      if (e.key === 'Enter' || e.key === ' ') {
-                        e.preventDefault();
-                        setIsVideoPlaying(true);
-                      }
-                    }}
-                  >
-                    <img
-                      src={videoThumb}
-                      alt="Production aerial landscape"
-                      className="about-video-img"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                    <button
-                      type="button"
-                      className="about-video-play-btn"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        setIsVideoPlaying(true);
-                      }}
-                      aria-label="Play video"
-                    >
-                      <FaPlay className="about-video-play-icon" aria-hidden="true" />
-                    </button>
-                  </div>
-                ) : (
-                  <iframe
-                    className="about-video-iframe"
-                    src={ABOUT_VIMEO_URL}
-                    title="At home in Ocala. At work everywhere."
-                    frameBorder="0"
-                    allow="autoplay; fullscreen; picture-in-picture; encrypted-media"
-                    allowFullScreen
-                  />
-                )}
+                <img
+                  src={aboutGreenImg}
+                  alt="At home in Ocala. At work everywhere."
+                  className="about-video-img"
+                  loading="lazy"
+                  decoding="async"
+                />
               </div>
               <span className="about-video-caption">
                 NINE PLACES. THE SAME COMMITMENT TO THE SHOT.
@@ -224,7 +182,8 @@ const About = () => {
               </h2>
 
               <p className="about-horizon-desc">
-                Our corporate offices and studios are in Ocala, Florida. Our productions take us across the United States&mdash;and well beyond it.
+               Bring your brand to life in our in-house video production studio. Based in Ocala, Florida, our facilities include a 2,500-square-foot professional video production studio equipped with industry-leading equipment to put your story on the screen.
+
               </p>
 
               <div className="about-destinations-block">

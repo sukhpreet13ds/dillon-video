@@ -132,7 +132,7 @@ const BookingModalForm = ({ preselectedService, onClose }) => {
               name="phone"
               value={formData.phone}
               onChange={handleChange}
-              placeholder="(352) 620-0686"
+              placeholder="(352) 000-0000"
               className="booking-form-input"
               required
             />

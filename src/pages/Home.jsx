@@ -82,7 +82,7 @@ const HOME_SERVICES = [
   {
     num: '09',
     title: 'Real Estate Photography',
-    desc: 'HDR architectural imaging, twilight captures, and immersive virtual walkthroughs.',
+    desc: 'HDR architectural imaging, twilight captures.',
     image: vserv9,
     link: '/real-estate'
   }
@@ -151,21 +151,11 @@ const CraftedVideoBox = ({ vimeoId, title, thumb, boxClass }) => {
 
   return (
     <div className={`crafted-video-box ${boxClass}`} ref={containerRef}>
-      <img
-        src={thumb}
-        alt={title}
-        className="crafted-video-thumb"
-        loading="lazy"
-        decoding="async"
-        style={{
-          opacity: isReady ? 0 : 1
-        }}
-      />
       {shouldLoad && (
         <iframe
           ref={iframeRef}
           className="crafted-video-iframe"
-          src={`https://player.vimeo.com/video/${vimeoId}?background=1&autoplay=1&loop=1&byline=0&title=0&muted=1&controls=0&autopause=0&transparent=0&playsinline=1&dnt=1&api=1`}
+          src={`https://drive.google.com/file/d/${vimeoId}/preview?autoplay=1&mute=1`}
           title={title}
           frameBorder="0"
           allow="autoplay; fullscreen; picture-in-picture; encrypted-media"
@@ -411,6 +401,7 @@ const Home = () => {
               <span className="hero-tag">BRANDING VIDEOS</span>
               <span className="hero-tag">DRONES</span>
               <span className="hero-tag">SHORT-FORM CONTENT</span>
+              <span className="hero-tag">LIVE EVENT PRODUCTION / STREAMING</span>
             </div>
 
             <div
@@ -523,7 +514,7 @@ const Home = () => {
           <p className="about-paragraph animate-on-scroll" data-animation="animate__fadeInUp">
             Dillon Video and Film Productions, Inc. was established in 1985. Since its inception, Dillon Video has specialized in professional video production services and has added additional services as technology evolved. With corporate offices and studios located in Ocala, Florida, Dillon Video continues to produce results-oriented projects across the US. Other projects have taken us to remote corners of the world, including Africa, Tahiti, Central America and the Caribbean.
           </p>
-          <a href="#about-more" className="about-link animate-on-scroll" data-animation="animate__fadeInUp">Know More</a>
+          <Link to="/about" className="about-link animate-on-scroll" data-animation="animate__fadeInUp">Know More</Link>
         </div>
       </section>
 
@@ -536,9 +527,9 @@ const Home = () => {
             <h2 className="crafted-title animate-on-scroll" data-animation="animate__fadeInUp">
               Crafted <em>with care.</em>
             </h2>
-            <a href="#contact" className="crafted-discuss-btn animate-on-scroll" data-animation="animate__fadeInUp">
+            <Link to="/contact" className="crafted-discuss-btn animate-on-scroll" data-animation="animate__fadeInUp">
               DISCUSS YOUR PROJECT
-            </a>
+            </Link>
           </div>
 
           {/* Video Grid */}
@@ -546,50 +537,50 @@ const Home = () => {
             {/* Card 1: Square & Larger */}
             <div className="crafted-card animate-on-scroll" data-animation="animate__fadeInUp">
               <CraftedVideoBox
-                vimeoId="729024737"
+                vimeoId="1L2bEsOb58mpTa-dI_9dYG09z5wbTebJ0"
                 title="Corporate Event Production"
-                thumb="https://i.vimeocdn.com/video/1467442577-412bc3d26a60e7e14a1c6f783b8d28ab10e457f07f565149ce83a4974747113a-d_640"
+                thumb="https://lh3.googleusercontent.com/d/1L2bEsOb58mpTa-dI_9dYG09z5wbTebJ0=w800"
                 boxClass="square-box"
               />
-              <div className="crafted-card-content">
+              {/* <div className="crafted-card-content">
                 <h3 className="crafted-card-title">John Speaking
                   <br />about Gilber</h3>
                 <p className="crafted-card-desc">
                   PROFESSIONAL SYNCHRONIZED MULTICAM COVERAGE FOR MASSIVE CORPORATE EVENTS, LIVE SPORTS, STAGE PLAYS, AND ENTERTAINMENT BROADCASTS.
                 </p>
-              </div>
+              </div> */}
             </div>
 
             {/* Card 2: Vertical / Staggered */}
             <div className="crafted-card card-staggered animate-on-scroll" data-animation="animate__fadeInUp">
               <CraftedVideoBox
-                vimeoId="1163760683"
+                vimeoId="155Sn-2_Xv_NhLQ4eYNScYAlvzqevxpzR"
                 title="Staging, Lighting & Audio"
-                thumb="https://i.vimeocdn.com/video/2120113912-0465ce4b5144bf816471d4cd71e229164ae5829aa30f96972e850a2f9299150e-d_640"
+                thumb="https://lh3.googleusercontent.com/d/155Sn-2_Xv_NhLQ4eYNScYAlvzqevxpzR=w800"
                 boxClass="portrait-box-tall"
               />
-              <div className="crafted-card-content">
+              {/* <div className="crafted-card-content">
                 <h3 className="crafted-card-title">Tino Martinez</h3>
                 <p className="crafted-card-desc">
                   ULTRA-RELIABLE, REDUNDANT LIVE PRODUCTION AND HIGH-BANDWIDTH STREAMING PIPELINES OPTIMIZED FOR REMOTE AUDIENCES ANYWHERE.
                 </p>
-              </div>
+              </div> */}
             </div>
 
             {/* Card 3: Vertical */}
             <div className="crafted-card animate-on-scroll" data-animation="animate__fadeInUp">
               <CraftedVideoBox
-                vimeoId="1163760789"
+                vimeoId="1xJPRs2xZJ2u2j57RkeTsiidBy_ET__UF"
                 title="Branding Videos"
-                thumb="https://i.vimeocdn.com/video/2120113532-f211edbde2a4465d2efbf2b4ab9d3c9e2b948ec11c33a6b59ce859c64b824125-d_640"
+                thumb="https://lh3.googleusercontent.com/d/1xJPRs2xZJ2u2j57RkeTsiidBy_ET__UF=w800"
                 boxClass="portrait-box"
               />
-              <div className="crafted-card-content">
+              {/* <div className="crafted-card-content">
                 <h3 className="crafted-card-title">Gabi Powel</h3>
                 <p className="crafted-card-desc">
                   STORIES WITH A CLEAR POINT OF VIEW- CRAFTED TO MOVE PEOPLE AND STRENGTHEN YOUR BRAND.
                 </p>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>

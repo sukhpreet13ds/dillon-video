@@ -5,6 +5,7 @@ import stagingThumb from '../assets/staging-thumbnail.png';
 import thumpThumb from '../assets/thump.webp';
 import clintonImg from '../assets/clinton.jpg';
 import faithImg from '../assets/faith.png';
+import tjReadyImg from '../assets/tjready.webp';
 
 export const AUTHORS = {
   clinton: {
@@ -22,6 +23,14 @@ export const AUTHORS = {
     role: 'ASSISTANT DIRECTOR OF MARKETING AT DILLON MEDIA GROUP',
     image: faithImg,
     link: '/author/faith'
+  },
+  tjready: {
+    id: 'tjready',
+    slug: 'tjready',
+    name: 'THOMAS ‘TJ’ READY',
+    role: 'OPERATIONS MANAGER AT DILLON MEDIA GROUP',
+    image: tjReadyImg,
+    link: '/author/tj-ready'
   }
 };
 
@@ -93,7 +102,7 @@ export const BLOGS_DATA = [
     category: 'Live & Broadcast',
     date: 'Nov 12, 2026',
     readTime: '6 min read',
-    author: AUTHORS.clinton,
+    author: AUTHORS.tjready,
     image: multiThumb,
     imageCaption: 'Multi-camera switcher control and live broadcast monitoring truck.',
     excerpt: 'What it takes to coordinate 8+ cameras, live graphics, and instant replay without missing a split-second moment in live television and streaming.',

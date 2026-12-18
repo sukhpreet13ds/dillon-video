@@ -992,10 +992,14 @@
   }
 
   .featured-video-wrapper {
+    position: relative;
     aspect-ratio: 16 / 9;
   }
 
   .featured-video-iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
     height: 100%;
   }
 
@@ -1961,6 +1965,49 @@
 
   .threecol-card {
     border-radius: 8px;
+    position: relative;
+  }
+
+  .threecol-card-iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+
+  .crafted-video-box {
+    position: relative;
+  }
+
+  .crafted-video-box.square-box,
+  .crafted-video-box.portrait-box-tall,
+  .crafted-video-box.portrait-box {
+    aspect-ratio: 16 / 9;
+  }
+
+  .crafted-video-iframe {
+    position: absolute;
+    inset: 0;
+    top: 0;
+    left: 0;
+    transform: none;
+    width: 100%;
+    height: 100%;
+  }
+
+  .video-modal-content {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
+  }
+
+  .video-modal-iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
   }
 
   .featured-video-section {
@@ -1972,10 +2019,14 @@
   }
 
   .featured-video-wrapper {
+    position: relative;
     aspect-ratio: 16 / 9;
   }
 
   .featured-video-iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
     height: 100%;
   }
 
@@ -2674,7 +2725,7 @@
 
   /* About - Mobile */
   .about-container {
-    padding: 0 1.25rem;
+    padding: 24px 0 1.25rem;
   }
 
   .about-hero-section {

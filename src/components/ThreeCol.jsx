@@ -1,24 +1,37 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
+import { Link } from 'react-router-dom';
+import c1a from '../assets/c1a.png';
+import c1b from '../assets/c1b.png';
+import c1c from '../assets/c1c.png';
+import c1d from '../assets/c1d.png';
+import c2a from '../assets/c2a.png';
+import c2b from '../assets/c2b.png';
+import c2c from '../assets/c2c.png';
+import c2d from '../assets/c2d.png';
+import c3a from '../assets/c3a.png';
+import c3b from '../assets/c3b.png';
+import c3c from '../assets/c3c.png';
+import c3d from '../assets/c3d.png';
 
 const COLUMN_1_VIDEOS = [
-  { id: "729024737", title: "John Speaking about Gilber", thumb: "https://i.vimeocdn.com/video/1467442577-412bc3d26a60e7e14a1c6f783b8d28ab10e457f07f565149ce83a4974747113a-d_640" },
-  { id: "1163760843", title: "Justin Gill", thumb: "https://i.vimeocdn.com/video/2120114334-267bfa11cbd5719f9d76520a1df8e0fabde8d44d1a03df1c8704f6fe386a4a78-d_640" },
-  { id: "1163760752", title: "Christina Kim", thumb: "https://i.vimeocdn.com/video/2120114083-ac19f0599337b803ec6220bad772db48d376c54ded6b46e6c37a47fed7e391df-d_640" },
-  { id: "1163760719", title: "Cass Meyer", thumb: "https://i.vimeocdn.com/video/2120100033-81309ebf37e3aa430a46b139e456bd6fe64f00fde890817fe2be5dadc93826eb-d_640" }
+  { id: "1L2bEsOb58mpTa-dI_9dYG09z5wbTebJ0", title: "Production Highlight 1", thumb: c1a },
+  { id: "1ZVZSRqKozxniEIKJsXHsT7sFvVDcvPEi", title: "Production Highlight 2", thumb: c1b },
+  { id: "1qIlBQTaglE0DQUb9q2NcImHLr0Zm17wv", title: "Production Highlight 3", thumb: c1c },
+  { id: "1qdi5vZ0M9jAmD94oSSJg9GDA9Q0rWqO4", title: "Production Highlight 4", thumb: c1d }
 ];
 
 const COLUMN_2_VIDEOS = [
-  { id: "742355601", title: "Miss Florida Citrus", thumb: "https://i.vimeocdn.com/video/1493652546-127d851072fb1d4076b989670f8e0711b5e64f03d132f153be0d98cc6191385b-d_640" },
-  { id: "1163760610", title: "Brandel Chamblee", thumb: "https://i.vimeocdn.com/video/2120099908-f1a225064a562ed446488832ee3961218d4f0aa6698d26ec61cbf039689e2081-d_640" },
-  { id: "1163760653", title: "Ryan Nash", thumb: "https://i.vimeocdn.com/video/2120114544-094cccbcfd6573ec51448d892dca236a2cc98a42d5bdf8b6c16f93603d1aa65e-d_640" },
-  { id: "1163760539", title: "Bailey Chamblee", thumb: "https://i.vimeocdn.com/video/2120114671-b45c99cd19e9fc91ed459d2f7e34dc5c9a78b0b5494e7c36a1bfde0005ce60d0-d_640" }
+  { id: "155Sn-2_Xv_NhLQ4eYNScYAlvzqevxpzR", title: "Production Highlight 5", thumb: c2a },
+  { id: "12SEOfoP814QeQVKeqiMI5rE2T2NgsHul", title: "Production Highlight 6", thumb: c2b },
+  { id: "1OXMwJhIuyjExAjVW5JwmMCahQKkCi2m4", title: "Production Highlight 7", thumb: c2c },
+  { id: "16GBwfxrZJNBPtXjRZTj0qCPOQO7kx-C9", title: "Production Highlight 8", thumb: c2d }
 ];
 
 const COLUMN_3_VIDEOS = [
-  { id: "928393679", title: "Jeep Spot", thumb: "https://i.vimeocdn.com/video/1823765479-a4e104c5b7958dfe311a067d8377ba1e0e0db42e2d59ebc086c4c397ead4cc97-d_640" },
-  { id: "1163760816", title: "Jimmy Hart", thumb: "https://i.vimeocdn.com/video/2120114237-6a20ba4e8ec8fffb27d30120a532427cad4c5f9b04d3c83eb5d19905cf151fd2-d_640" },
-  { id: "908831622", title: "Surrency with graphics", thumb: "https://i.vimeocdn.com/video/1792021532-0f0f8a842af40139cd2a06566c9e9ac3e6fab78ad39937d15ba3dca37d9b62e8-d_640" },
-  { id: "908830409", title: "Lisa Citrus Q & A", thumb: "https://i.vimeocdn.com/video/1792020080-69b4aae5780835bc027df5db9891d7d273a2b7bd56c3ccb134a40b115d70e7dc-d_640" }
+  { id: "1xJPRs2xZJ2u2j57RkeTsiidBy_ET__UF", title: "Production Highlight 9", thumb: c3a },
+  { id: "1Ma2NUwuUqODx8pNR3DPpHqPUK_I_5d_2", title: "Production Highlight 10", thumb: c3b },
+  { id: "1QmJvqvmcQ1mvED9KSihgA5PZJ0wN1Cs5", title: "Production Highlight 11", thumb: c3c },
+  { id: "1XtRrmhUS5lDLczbCuZlWpi0kpljdGwu1", title: "Production Highlight 12", thumb: c3d }
 ];
 
 const ScrollingColumn = ({ videos, direction, colIndex, hoveredId, setHoveredId, isInView }) => {
@@ -213,21 +226,27 @@ const ScrollingColumn = ({ videos, direction, colIndex, hoveredId, setHoveredId,
               }}
             >
               {isHovered ? (
-                <iframe
-                  className="threecol-card-iframe"
-                  src={`https://player.vimeo.com/video/${video.id}?background=1&autoplay=1&loop=1&byline=0&title=0&muted=1&controls=0&autopause=0&transparent=0&playsinline=1&dnt=1`}
-                  title={video.title}
-                  frameBorder="0"
-                  allow="autoplay; fullscreen; picture-in-picture; encrypted-media"
-                />
+<div className="threecol-card-video">
+  <iframe
+    className="threecol-card-iframe"
+    src={`https://drive.google.com/file/d/${video.id}/preview?autoplay=1&mute=1`}
+    title={video.title}
+    frameBorder="0"
+    allow="autoplay; fullscreen; picture-in-picture; encrypted-media"
+    allowFullScreen
+  />
+</div>
               ) : (
                 <img
                   src={video.thumb}
                   alt={video.title}
                   className="threecol-card-thumb"
-                  loading="lazy"
+                  loading="eager"
                   decoding="async"
                   onLoad={updateHeight}
+                  onError={(e) => {
+                    e.currentTarget.style.display = 'none';
+                  }}
                 />
               )}
             </div>
@@ -274,9 +293,9 @@ const ThreeCol = () => {
               Brand-Trusted.<br />
               Market-Leading.
             </h2>
-            <a href="#contact" className="threecol-cta animate-on-scroll" data-animation="animate__fadeInUp">
+            <Link to="/contact" className="threecol-cta animate-on-scroll" data-animation="animate__fadeInUp">
               <span className="threecol-cta-text">Get In Touch &rarr;</span>
-            </a>
+            </Link>
           </div>
         </div>
 

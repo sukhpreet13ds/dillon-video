@@ -90,8 +90,8 @@ const HELP_CARDS = [
     icon: FaPhoneAlt,
     title: 'Producer Hotline',
     desc: 'Prefer to talk through your project live? Speak directly with our executive producers.',
-    link: 'tel:3526200686',
-    linkText: '(352) 620-0686'
+    link: 'tel:3522292711',
+    linkText: '(352) 229-2711'
   },
   {
     icon: FaEnvelope,
@@ -115,7 +115,7 @@ const HelpCenter = () => {
   const filteredFaqs = FAQS_DATA.filter((faq) => {
     const matchesCategory = activeCategory === 'All Questions' || faq.category === activeCategory;
     const matchesSearch = faq.q.toLowerCase().includes(searchQuery.toLowerCase()) ||
-                          faq.a.toLowerCase().includes(searchQuery.toLowerCase());
+      faq.a.toLowerCase().includes(searchQuery.toLowerCase());
     return matchesCategory && matchesSearch;
   });
 

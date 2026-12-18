@@ -83,7 +83,7 @@ const SERVICES_DATA = [
     id: 'real-estate-photography',
     title: 'Real Estate Photography',
     link: '/real-estate',
-    description: 'HDR architectural photography, cinematic twilight imaging, and immersive virtual walkthroughs that elevate luxury property listings.',
+    description: 'HDR architectural photography and cinematic twilight imaging that elevate luxury property listings.',
     tags: ['Architectural HDR', 'Twilight Shots', 'Virtual Tours', 'Aerial Scenics'],
     image: howWorkBg9
   }
@@ -385,9 +385,9 @@ const Navbar = () => {
 
           {/* Action Buttons */}
           <div className="navbar-actions">
-            <a href="tel:3526200686" className="nav-phone-btn" onClick={closeMegaMenu}>
+            <a href="tel:3522292711" className="nav-phone-btn" onClick={closeMegaMenu}>
               <FaPhoneAlt className="nav-phone-icon" aria-hidden="true" />
-              <span>(352) 620-0686</span>
+              <span>(352) 229-2711</span>
             </a>
             <Link to="/contact" className="nav-cta-btn" onClick={closeMegaMenu}>
               <span>Get in Touch</span>
@@ -455,9 +455,9 @@ const Navbar = () => {
 
           {/* Capsule Actions */}
           <div className="capsule-actions">
-            <a href="tel:3526200686" className="capsule-phone-btn" onClick={closeMegaMenu}>
+            <a href="tel:3522292711" className="capsule-phone-btn" onClick={closeMegaMenu}>
               <FaPhoneAlt className="capsule-phone-icon" aria-hidden="true" />
-              <span>(352) 620-0686</span>
+              <span>(352) 229-2711</span>
             </a>
             <Link to="/contact" className="capsule-cta-btn" onClick={closeMegaMenu}>
               <span>Get in Touch</span>
@@ -563,9 +563,9 @@ const Navbar = () => {
           </ul>
 
           <div className="mobile-nav-footer-actions">
-            <a href="tel:3526200686" className="mobile-nav-phone-btn" onClick={closeMobileMenu}>
+            <a href="tel:3522292711" className="mobile-nav-phone-btn" onClick={closeMobileMenu}>
               <FaPhoneAlt className="nav-phone-icon" aria-hidden="true" />
-              <span>(352) 620-0686</span>
+              <span>(352) 229-2711</span>
             </a>
             <Link to="/contact" className="mobile-nav-cta-btn" onClick={closeMobileMenu}>
               <span>Get in Touch</span>
@@ -586,9 +586,9 @@ const Navbar = () => {
             )}
             <div className="mobile-nav-video-overlay"></div>
             <div className="mobile-nav-video-text">
-               <div className="video-line left-line"></div>
-               <span>Let's Shoot</span>
-               <div className="video-line right-line"></div>
+              <div className="video-line left-line"></div>
+              <span>Let's Shoot</span>
+              <div className="video-line right-line"></div>
             </div>
           </div>
         </div>

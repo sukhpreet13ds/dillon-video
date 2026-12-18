@@ -22,9 +22,10 @@ import Blogs from './pages/Blogs'
 import Blogview from './pages/Blogview'
 import Clinton from './authors/Clinton'
 import Faith from './authors/Faith'
-import CustomerStories from './pages/CustomerStories'
+import TjReady from './authors/TjReady'
+// import CustomerStories from './pages/CustomerStories'
 import EventSummit from './pages/EventSummit'
-import WhatsNew from './pages/WhatsNew'
+// import WhatsNew from './pages/WhatsNew'
 import HelpCenter from './pages/HelpCenter'
 import ThankYou from './pages/ThankYou'
 import Privacy from './pages/Privacy'
@@ -63,13 +64,17 @@ function App() {
           <Route path="/authors/clinton" element={<Clinton />} />
           <Route path="/author/faith" element={<Faith />} />
           <Route path="/authors/faith" element={<Faith />} />
-          <Route path="/customer-stories" element={<CustomerStories />} />
-          <Route path="/stories" element={<CustomerStories />} />
+          <Route path="/author/tj-ready" element={<TjReady />} />
+          <Route path="/authors/tj-ready" element={<TjReady />} />
+          <Route path="/author/tjready" element={<TjReady />} />
+          <Route path="/authors/tjready" element={<TjReady />} />
+          {/* <Route path="/customer-stories" element={<CustomerStories />} /> */}
+          {/* <Route path="/stories" element={<CustomerStories />} /> */}
           <Route path="/events-summits" element={<EventSummit />} />
           <Route path="/event-summit" element={<EventSummit />} />
           <Route path="/events" element={<EventSummit />} />
-          <Route path="/whats-new" element={<WhatsNew />} />
-          <Route path="/what-is-new" element={<WhatsNew />} />
+          {/* <Route path="/whats-new" element={<WhatsNew />} /> */}
+          {/* <Route path="/what-is-new" element={<WhatsNew />} /> */}
           <Route path="/help-center" element={<HelpCenter />} />
           <Route path="/help" element={<HelpCenter />} />
           <Route path="/branding" element={<Branding />} />

@@ -8,13 +8,23 @@ const RAW_TESTIMONIALS = [
   },
   {
     id: 1,
-    quote: "Jeff, Adam ,and TJ are true professionals, the level of quality work never disappointing. I would recommend this fine company to anyone who wants to enhance their look of their business . From drone photography and top quality video production these guys do it all.",
-    author: "Robert Knowles"
+    quote: "Their contributions to various projects over the years have resulted in great partnerships…",
+    author: "Kevin Christian, Director of Public Relations, Marion County Public Schools"
   },
   {
     id: 2,
-    quote: "Gina was very personable, knowledgeable and professional. The video turned out amazing and captured the essence of what our brand needed.",
-    author: "Sherri Vaughn"
+    quote: "The SEYF has received over 10,000 views and 3,000 hours of watch time each year, thanks to the efforts of Dillon.",
+    author: "Sara LeFils, Executive Director, Southeastern Youth Fair"
+  },
+  {
+    id: 3,
+    quote: "Their services give us the opportunity to provide our sellers with quality tools in a timely manner.",
+    author: "Thomas Ventura, President, Ocala Breeders’ Sales Company"
+  },
+  {
+    id: 4,
+    quote: "I can’t speak highly enough about Dillon Video, the team, the work they do, and the team’s ability to deliver above what’s promised.",
+    author: "Frank Alosa, Texas Thoroughbred Association Sales"
   }
 ];
 

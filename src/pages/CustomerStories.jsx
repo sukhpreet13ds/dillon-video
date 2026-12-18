@@ -11,12 +11,10 @@ import stagingThumb from '../assets/staging-thumbnail.png';
 import droneThumb from '../assets/drone-thumbnail.webp';
 import corporateThumb from '../assets/corporate-thumbnail.png';
 
-import logo1 from '../assets/logo1.svg';
+import logo1 from '../assets/logo1.png';
 import logo2 from '../assets/logo2.svg';
 import logo3 from '../assets/logo3.svg';
 import logo4 from '../assets/logo4.svg';
-import logo5 from '../assets/logo5.svg';
-import logo6 from '../assets/logo6.png';
 
 const CATEGORIES = [
   'All Stories',
@@ -142,8 +140,6 @@ const CLIENT_LOGOS = [
   { src: logo2, alt: "Phillips CJDR" },
   { src: logo3, alt: "OcalaBets" },
   { src: logo4, alt: "Marion County Sheriff" },
-  { src: logo5, alt: "Twisted Garage" },
-  { src: logo6, alt: "Ocala Fire Rescue" }
 ];
 
 const CustomerStories = () => {
@@ -312,8 +308,8 @@ const CustomerStories = () => {
                 <span>Start a Project Inquiry</span>
                 <FaArrowRight className="btn-arrow" />
               </Link>
-              <a href="tel:3526200686" className="stories-secondary-btn">
-                <span>Call (352) 620-0686</span>
+              <a href="tel:3522292711" className="stories-secondary-btn">
+                <span>Call (352) 229-2711</span>
               </a>
             </div>
           </div>

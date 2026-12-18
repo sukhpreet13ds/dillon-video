@@ -5,12 +5,14 @@ import useScrollAnimation from '../hooks/useScrollAnimation';
 import Footer from '../components/Footer';
 import aboutRightImg from '../assets/about-right.png';
 import ctaBg from '../assets/cta-bg.png';
-import logo1 from '../assets/logo1.svg';
+import logo1 from '../assets/logo1.png';
 import logo2 from '../assets/logo2.svg';
 import logo3 from '../assets/logo3.svg';
 import logo4 from '../assets/logo4.svg';
-import logo5 from '../assets/logo5.svg';
-import logo6 from '../assets/logo6.png';
+import logo11 from '../assets/logo11.webp';
+import logo22 from '../assets/logo22.png';
+import logo33 from '../assets/logo33.png';
+import logo44 from '../assets/logo44.webp';
 
 const SERVICE_PILLS = [
   'Branding Videos',
@@ -29,8 +31,10 @@ const CLIENT_LOGOS = [
   { src: logo2, alt: "Phillips CJDR" },
   { src: logo3, alt: "OcalaBets" },
   { src: logo4, alt: "Marion County Sheriff" },
-  { src: logo5, alt: "Twisted Garage" },
-  { src: logo6, alt: "Ocala Fire Rescue" }
+  { src: logo11, alt: "Client Partner" },
+  { src: logo22, alt: "Client Partner" },
+  { src: logo33, alt: "Client Partner" },
+  { src: logo44, alt: "Client Partner" },
 ];
 
 const Contact = () => {
@@ -136,8 +140,8 @@ const Contact = () => {
               {/* Phone Sub-block */}
               <div className="contact-phone-block">
                 <span className="contact-phone-tag">PREFER TO TALK IT THROUGH?</span>
-                <a href="tel:3526200686" className="contact-phone-number">
-                  (352) 620-0686
+                <a href="tel:3522292711" className="contact-phone-number">
+                  (352) 229-2711
                 </a>
                 <p className="contact-location-info">
                   Based in Ocala, Florida.<br />
