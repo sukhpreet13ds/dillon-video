@@ -17,7 +17,7 @@ import vserv4 from '../assets/vserv4.jpg';
 import vserv5 from '../assets/vserv5.jpg';
 import vserv6 from '../assets/vserv6.jpg';
 import vserv7 from '../assets/vserv7.jpg';
-import vserv8 from '../assets/vserv8.jpg';
+import vserv8 from '../assets/aboutGreen.webp';
 import vserv9 from '../assets/vserv9.jpg';
 import useScrollAnimation from '../hooks/useScrollAnimation';
 
