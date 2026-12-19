@@ -1983,7 +1983,7 @@
   .crafted-video-box.square-box,
   .crafted-video-box.portrait-box-tall,
   .crafted-video-box.portrait-box {
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 16 / 26;
   }
 
   .crafted-video-iframe {
@@ -3727,4 +3727,13 @@
     width: 100%;
     justify-content: center;
   }
+  .featured-video-iframe {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  transform: translate(-50%, -50%);
+}
 }

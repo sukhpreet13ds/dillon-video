@@ -19,6 +19,13 @@ import vserv6 from '../assets/vserv6.jpg';
 import vserv7 from '../assets/vserv7.jpg';
 import vserv8 from '../assets/aboutGreen.webp';
 import vserv9 from '../assets/vserv9.jpg';
+import direct1 from '../assets/direct1.mp4';
+import direct2 from '../assets/direct2.mp4';
+import direct3 from '../assets/direct3.mp4';
+import c3d from '../assets/c3d.png';
+import c2a from '../assets/c2a.png';
+import c2b from '../assets/c2b.png';
+import fullThumb from '../assets/fullThumb.jpg'
 import useScrollAnimation from '../hooks/useScrollAnimation';
 
 // 9 Services Data for the 3x3 Home Showcase
@@ -89,11 +96,10 @@ const HOME_SERVICES = [
 ];
 
 // Optimized Lazy-loading Video Box for Crafted Section
-const CraftedVideoBox = ({ vimeoId, title, thumb, boxClass }) => {
+const CraftedVideoBox = ({ videoSrc, title, thumb, boxClass }) => {
   const [shouldLoad, setShouldLoad] = useState(false);
-  const [isReady, setIsReady] = useState(false);
   const containerRef = useRef(null);
-  const iframeRef = useRef(null);
+  const videoRef = useRef(null);
 
   useEffect(() => {
     const el = containerRef.current;
@@ -104,22 +110,12 @@ const CraftedVideoBox = ({ vimeoId, title, thumb, boxClass }) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             setShouldLoad(true);
-            if (iframeRef.current && iframeRef.current.contentWindow) {
-              try {
-                iframeRef.current.contentWindow.postMessage(
-                  JSON.stringify({ method: 'play' }),
-                  '*'
-                );
-              } catch { }
+            if (videoRef.current) {
+              videoRef.current.play().catch(() => {});
             }
           } else {
-            if (iframeRef.current && iframeRef.current.contentWindow) {
-              try {
-                iframeRef.current.contentWindow.postMessage(
-                  JSON.stringify({ method: 'pause' }),
-                  '*'
-                );
-              } catch { }
+            if (videoRef.current) {
+              videoRef.current.pause();
             }
           }
         });
@@ -134,33 +130,31 @@ const CraftedVideoBox = ({ vimeoId, title, thumb, boxClass }) => {
     return () => observer.disconnect();
   }, []);
 
-  const handleIframeLoad = () => {
-    if (iframeRef.current && iframeRef.current.contentWindow) {
-      try {
-        iframeRef.current.contentWindow.postMessage(
-          JSON.stringify({ method: 'addEventListener', value: 'play' }),
-          '*'
-        );
-      } catch { }
-    }
-    // Smooth crossfade after buffer
-    setTimeout(() => {
-      setIsReady(true);
-    }, 1000);
-  };
-
   return (
     <div className={`crafted-video-box ${boxClass}`} ref={containerRef}>
-      {shouldLoad && (
-        <iframe
-          ref={iframeRef}
+      {shouldLoad ? (
+        <video
+          ref={videoRef}
           className="crafted-video-iframe"
-          src={`https://drive.google.com/file/d/${vimeoId}/preview?autoplay=1&mute=1`}
-          title={title}
-          frameBorder="0"
-          allow="autoplay; fullscreen; picture-in-picture; encrypted-media"
-          onLoad={handleIframeLoad}
+          src={videoSrc}
+          poster={thumb}
+          aria-label={title}
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
         />
+      ) : (
+        thumb && (
+          <img
+            src={thumb}
+            alt={title}
+            className="crafted-video-thumb"
+            loading="lazy"
+            decoding="async"
+          />
+        )
       )}
     </div>
   );
@@ -537,9 +531,9 @@ const Home = () => {
             {/* Card 1: Square & Larger */}
             <div className="crafted-card animate-on-scroll" data-animation="animate__fadeInUp">
               <CraftedVideoBox
-                vimeoId="1L2bEsOb58mpTa-dI_9dYG09z5wbTebJ0"
+                videoSrc={direct1}
                 title="Corporate Event Production"
-                thumb="https://lh3.googleusercontent.com/d/1L2bEsOb58mpTa-dI_9dYG09z5wbTebJ0=w800"
+                thumb={c3d}
                 boxClass="square-box"
               />
               {/* <div className="crafted-card-content">
@@ -554,9 +548,9 @@ const Home = () => {
             {/* Card 2: Vertical / Staggered */}
             <div className="crafted-card card-staggered animate-on-scroll" data-animation="animate__fadeInUp">
               <CraftedVideoBox
-                vimeoId="155Sn-2_Xv_NhLQ4eYNScYAlvzqevxpzR"
+                videoSrc={direct2}
                 title="Staging, Lighting & Audio"
-                thumb="https://lh3.googleusercontent.com/d/155Sn-2_Xv_NhLQ4eYNScYAlvzqevxpzR=w800"
+                thumb={c2a}
                 boxClass="portrait-box-tall"
               />
               {/* <div className="crafted-card-content">
@@ -570,10 +564,10 @@ const Home = () => {
             {/* Card 3: Vertical */}
             <div className="crafted-card animate-on-scroll" data-animation="animate__fadeInUp">
               <CraftedVideoBox
-                vimeoId="1xJPRs2xZJ2u2j57RkeTsiidBy_ET__UF"
+                videoSrc={direct3}
                 title="Branding Videos"
-                thumb="https://lh3.googleusercontent.com/d/1xJPRs2xZJ2u2j57RkeTsiidBy_ET__UF=w800"
                 boxClass="portrait-box"
+                thumb={c2b}
               />
               {/* <div className="crafted-card-content">
                 <h3 className="crafted-card-title">Gabi Powel</h3>
@@ -594,7 +588,7 @@ const Home = () => {
         <div className="featured-video-container">
           <div className="featured-video-wrapper animate-on-scroll" data-animation="animate__zoomIn" onClick={toggleFeaturedVideo}>
             <img
-              src="https://i.ytimg.com/vi/50ngZiCfsxE/maxresdefault.jpg"
+              src={fullThumb}
               alt="Dillon Featured Video"
               className="featured-video-thumb"
               loading="lazy"
@@ -603,21 +597,24 @@ const Home = () => {
                 opacity: isFeaturedLoaded ? 0 : 1
               }}
             />
-            {isFeaturedMounted && (
-              <iframe
-                ref={featuredIframeRef}
-                className="featured-video-iframe"
-                src="https://www.youtube.com/embed/50ngZiCfsxE?enablejsapi=1&autoplay=1&mute=1&controls=0&rel=0&loop=1&playlist=50ngZiCfsxE&playsinline=1&modestbranding=1&showinfo=0&iv_load_policy=3"
-                title="Dillon Featured Video"
-                frameBorder="0"
-                allow="autoplay; encrypted-media; picture-in-picture"
-                onLoad={() => {
-                  setTimeout(() => {
-                    setIsFeaturedLoaded(true);
-                  }, 1000);
-                }}
-              />
-            )}
+        
+{isFeaturedMounted && (
+  <iframe
+    ref={featuredIframeRef}
+    className="featured-video-iframe"
+    src="https://www.youtube.com/embed/NxuOtrNRM68?autoplay=1&mute=1&controls=0&rel=0&loop=1&playlist=NxuOtrNRM68&playsinline=1&enablejsapi=1"
+    title="Dillon Featured Video"
+    frameBorder="0"
+    allow="autoplay; encrypted-media; picture-in-picture"
+    allowFullScreen
+    onLoad={() => {
+      setTimeout(() => {
+        setIsFeaturedLoaded(true);
+      }, 1000);
+    }}
+  />
+)}
+
             {/* Click layer to intercept clicks and toggle play/pause */}
             <div className="featured-video-overlay" />
 
