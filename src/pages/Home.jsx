@@ -24,7 +24,7 @@ import direct2 from '../assets/direct2.mp4';
 import direct3 from '../assets/direct4.mp4';
 import c3d from '../assets/c3d.png';
 import c2a from '../assets/c2a.png';
-import c2b from '../assets/c2b.png';
+import c2b from '../assets/thumbnail4.webp';
 import fullThumb from '../assets/fullThumb.jpg'
 import useScrollAnimation from '../hooks/useScrollAnimation';
 
